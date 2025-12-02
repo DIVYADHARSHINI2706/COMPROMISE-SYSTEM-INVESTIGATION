@@ -1,0 +1,46 @@
+﻿Created By Exterro® FTK® Imager 8.2.0.26 
+
+Case Information: 
+Acquired using: ADI8.2.0.26
+Case Number: 111
+Evidence Number:  
+Unique Description: 
+Examiner: DIVYA DHARSHINI.M
+Notes:  
+
+--------------------------------------------------------------
+
+Information for D:\Project\COMPROMISE SYSTEM INVESTIGATION:
+
+Physical Evidentiary Item (Source) Information:
+[Device Info]
+ Source Type: Physical
+[Drive Geometry]
+ Cylinders: 12
+ Tracks per Cylinder: 255
+ Sectors per Track: 63
+ Bytes per Sector: 512
+ Sector Count: 204,800
+[Physical Drive Information]
+ Drive Model: Microsoft Virtual Disk
+ Drive Interface Type: SCSI
+ Removable drive: False
+ Source data size: 100 MB
+ Sector count:    204800
+[Computed Hashes]
+ MD5 checksum:    3a8ffc0dd606dc9903c2148d087de52f
+ SHA1 checksum:   06f595f1c0afdb9459aab8755aaa9d8c0a215a90
+
+Image Information:
+ Acquisition started:   Tue Dec  2 19:43:05 2025
+ Acquisition finished:  Tue Dec  2 19:43:05 2025
+ Segment list:
+  D:\Project\COMPROMISE SYSTEM INVESTIGATION.001
+ COMPUTED HASH :  3a8ffc0dd606dc9903c2148d087de52f
+ COMPUTED HASH :  06f595f1c0afdb9459aab8755aaa9d8c0a215a90
+
+Image Verification Results:
+ Verification started:  Tue Dec  2 19:43:06 2025
+ Verification finished: Tue Dec  2 19:43:06 2025
+ MD5 checksum:    3a8ffc0dd606dc9903c2148d087de52f : verified
+ SHA1 checksum:   06f595f1c0afdb9459aab8755aaa9d8c0a215a90 : verified

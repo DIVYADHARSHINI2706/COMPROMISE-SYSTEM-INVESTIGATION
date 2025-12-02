@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AutopsyCase>
+  <SchemaVersion>6.0</SchemaVersion>
+  <CreatedDate>2025/12/02 19:45:32 (IST)</CreatedDate>
+  <ModifiedDate>2025/12/02 19:45:42 (IST)</ModifiedDate>
+  <CreatedByAutopsyVersion>4.22.1</CreatedByAutopsyVersion>
+  <SavedByAutopsyVersion>4.22.1</SavedByAutopsyVersion>
+  <Case>
+    <Name>compromise_system_ivestigation_20251202_194532</Name>
+    <DisplayName>COMPROMISE SYSTEM IVESTIGATION</DisplayName>
+    <Number>1</Number>
+    <Examiner>DIVYA DHARSHINI</Examiner>
+    <ExaminerPhone>9842233785</ExaminerPhone>
+    <ExaminerEmail>divyamanoharan2706@gmail.com</ExaminerEmail>
+    <CaseNotes/>
+    <CaseType>Single-user case</CaseType>
+    <Database/>
+    <CaseDatabase>autopsy.db</CaseDatabase>
+    <TextIndex/>
+  </Case>
+  <ContentProvider>
+    <Name/>
+  </ContentProvider>
+  <OriginalCase/>
+</AutopsyCase>

@@ -1,0 +1,63 @@
+Case Summary
+
+This investigation involved the unexpected deletion of a sensitive file titled final_report_deleted.txt. The file contained critical details related to the project’s internal operations. After a thorough inquiry of system logs, user access patterns, and file-handling activity, the case has been successfully solved.
+
+The analysis confirmed that the file did not disappear due to system failure or accidental removal—it was intentionally deleted.
+
+
+---
+
+2. Files Identified and Retrieved
+
+During the investigation, the following related files were discovered and safely copied for evidence preservation:
+
+ProjectPlan.pdf
+
+ClientData.xlsx
+
+
+Both files have now been secured and preserved in the case archive for further reference.
+
+
+---
+
+3. Responsible User
+
+User Identified: yourname
+
+System logs and activity records point to this user as the one who removed the file. The deletion was deliberate, and the forensic timeline confirms no third-party interference.
+
+
+---
+
+4. Reason for Deletion
+
+Upon review, the user stated the reason for deletion as:
+
+> “It contained the truth.”
+
+
+
+This indicates that the deleted file held important or potentially sensitive information that the user intended to remove from accessible storage.
+
+
+---
+
+5. Technical Findings
+
+No malware, ransomware, or external attack was detected.
+
+File-deletion commands were executed manually through the system terminal.
+
+Hash comparison confirms no tampering in the copied evidence files.
+
+Audit logs match the user’s activity timestamp, confirming authenticity.
+
+
+
+---
+
+6. Conclusion
+
+The case is now officially closed.
+The responsible user has been identified, evidence has been safely secured, and the reason for deletion has been documented. All findings are consistent and verified.
